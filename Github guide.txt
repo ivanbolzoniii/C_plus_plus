@@ -1,0 +1,31 @@
+cd C:\Users\109016\Desktop\Quant Job\Quant Portfolio\Official Github Portfolio\MATLAB
+
+--------- to add to github : first time -------------
+
+da POWERSHELL   ( per afar comparire l ecartelle vuote)
+
+cd "C:\Users\109016\Desktop\Quant Job\Quant Portfolio\Official Github Portfolio\MATLAB"
+Get-ChildItem -Directory -Recurse | Where-Object { ($_ | Get-ChildItem).Count -eq 0 } | ForEach-Object { New-Item -ItemType File -Name ".gitkeep" -Path $_.FullName }
+
+
+git init
+git remote add origin https://github.com/ivanbolzoniii/MATLAB.git
+
+git add .
+git commit -m "First commit for MATLAB repo"
+git push --set-upstream origin main
+
+
+---------- to commit to github
+
+git add .
+git commit -m "5th Commit : see CHANGELOG. Project ended"
+git push
+
+------------  to download form github
+
+# if you want to skip new contents of To Do.txt
+git checkout -- "To Do.txt"
+
+# Then do this
+git pull origin main
